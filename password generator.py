@@ -1,0 +1,20 @@
+import random
+import string
+
+def generate_password(length):
+    characters = string.ascii_letters + string.digits + string.punctuation
+    password = ""
+
+    for i in range(length):
+        password += random.choice(characters)
+
+    return password
+
+length = int(input("Enter password length: "))
+
+password = generate_password(length)
+
+print("\nGenerated Password:", password)
+print("Password Length:", len(password))
+print("Password generated successfully!")
+print("Thank you for using Password Generator.")
